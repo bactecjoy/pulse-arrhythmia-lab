@@ -1,8 +1,0 @@
-{
-  "project": "PULSE — Cardiac Rhythm Analysis Lab",
-  "algorithm": "RandomForestClassifier",
-  "features": ["heart_rate", "pr_interval", "qrs_duration", "qt_interval", "rr_variability", "st_elevation", "t_wave_inversion", "lf_hf_ratio"],
-  "target": "arrhythmia",
-  "classes": [0, 1],
-  "educational_only": true
-}
